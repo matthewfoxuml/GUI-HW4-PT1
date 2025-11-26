@@ -1,0 +1,46 @@
+<!-- 
+File: index.html
+GUI Assignment: Creating a dynamic multiplication table
+Matt Fox, UML CS, matthew_fox1@student.uml.edu
+Date: November 11, 2025
+Description: html for dynamic multiplication table using JQuery Validation -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dynamic Multiplication Table - Part 1</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+</head>
+<body>
+  <h1>Dynamic Multiplication Table Generator</h1>
+
+  <form id="matrixForm">
+    <div class="input-group">
+      <label for="rowStart">Minimum Row Value:</label>
+      <input type="number" id="rowStart" name="rowStart" min="-50" max="50" />
+
+      <label for="rowEnd">Maximum Row Value:</label>
+      <input type="number" id="rowEnd" name="rowEnd" min="-50" max="50" />
+
+      <label for="columnStart">Minimum Column Value:</label>
+      <input type="number" id="columnStart" name="columnStart" min="-50" max="50" />
+
+      <label for="columnEnd">Maximum Column Value:</label>
+      <input type="number" id="columnEnd" name="columnEnd" min="-50" max="50" />
+
+      <button type="submit" id="generateBtn">Generate Table</button>
+      <button type="button" id="clearBtn">Clear</button>
+    </div>
+  </form>
+
+  <div id="tableContainer"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

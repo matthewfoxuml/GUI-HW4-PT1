@@ -1,0 +1,96 @@
+/* // <!-- 
+// File: style.css
+// GUI Assignment 4 PT1: Creating a dynamic multiplication table with jquery 
+// Matt Fox, UML CS, matthew_fox1@student.uml.edu
+// Date: November 25, 2025
+// Description: CSS for dynamic multiplication table using JQuery Validation --> */
+
+body {
+  font-family: "Courier New", monospace; 
+  margin: 30px;
+  background-color: #f2f7fa;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;   
+  gap: 20px;               
+  font-family: "Courier New", monospace; 
+  font-weight: bold;
+}
+
+
+button {
+  background-color: #d40000;
+  color: black;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+
+
+#tableContainer {
+  overflow: auto;
+  max-height: 500px;
+  background: white;
+}
+
+table {
+  border-collapse: collapse;
+  margin: auto;
+
+}
+
+th, td {
+  border: 3px solid #555;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #000000;
+  color: white;
+  position: sticky;
+  top: 0;
+}
+
+th:first-child {
+  left: 0;
+}
+
+
+label.error {
+  color: #c62828;
+  font-size: 15px;
+  text-align: center;
+
+}
+
+
+th:first-child {
+  left: 0;
+}
+
+button {
+  font-family: "Courier New", Courier, monospace;
+}
+
+
+.table-wrap {
+  overflow: auto;
+  max-height: 500px;
+  background: white;
+}
